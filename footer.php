@@ -4,7 +4,7 @@
             <div class="col-md-6 mb-3">
                 <img src="assets/Blue Waves Surfing Club Logo.png" width="70" height="70">
                 <p> Empowering learners through accessible and engaging online education.
-                    Byway is a leading online learning platform dedicated to providing high-quality, flexible, and affordable educational experiences.
+                    Byway is a leading online learning platform dedicated to providing high-quality, flexible, affordable educational experiences.
             </div>
             <div class="col-md-2 mb-3  ms-0.75 ">
                 <h5>Get Help</h5>
