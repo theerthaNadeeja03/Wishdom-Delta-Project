@@ -1,0 +1,32 @@
+.hero{
+    height: 85vh;
+    display: flex;
+    background-image: linear-gradient(rgba(0,0,0,0.5)),url(../images/background.jpg);
+    background-repeat: no-repeat ;
+    background-size: cover;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    flex-direction: column;
+    padding: 100px;
+    text-align: center;
+}
+.hero-title{
+    font-size: 60px;
+}
+a{
+    text-decoration: none;
+    color: white;
+    font-weight: lighter;
+    font-size:large;
+    
+}
+footer{
+    background-color: #2B3A41;
+    color: white;
+    padding: 50px;
+}
+
+.login{
+    background-image:linear-gradient(rgba(0,0,0,0.5)),url(../images/login.jpg);
+}

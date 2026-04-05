@@ -1,0 +1,22 @@
+.about-hero{
+    height: 65vh;
+    width: 100%;
+    display: flex;
+    background-image:url("../images/contact\ us.jpeg");
+    background-repeat: no-repeat ;
+    background-size: center;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    text-align: center;
+    background-size: cover;
+}
+.about-hero-title{
+    font-size: 60px;
+    
+}
+.card{
+    background-color: #4E4C4C !important;
+    color: white !important;
+}
+

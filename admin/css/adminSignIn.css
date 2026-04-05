@@ -1,0 +1,21 @@
+body{ 
+    background-color: #CDE8EF !important;
+}
+.adminbox{
+    background-color:#7DC2D0;
+    width: 500px;
+    height: 500px;
+    padding: 50px;
+    border-radius: 20px !important;
+}
+.admininput{
+    padding: 15px !important;
+    border-radius: 20px !important;
+
+}
+.adminbtn{
+    padding: 15px !important;
+    border-radius: 20px !important;
+    background-color: #3F5965 !important;
+    color: white !important;
+}

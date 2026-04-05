@@ -1,0 +1,14 @@
+.history {
+  height: 100vh;
+  display: flex;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.7)),
+    url(../images/aboutusbackground.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  flex-direction: column;
+  text-align: center;
+}
+
